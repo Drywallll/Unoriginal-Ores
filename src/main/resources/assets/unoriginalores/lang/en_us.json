@@ -1,0 +1,13 @@
+{
+  "itemGroup.unoriginalores": "Example Mod Tab",
+  "block.unoriginalores.example_block": "Example Block",
+  "item.unoriginalores.example_item": "Example Item",
+
+  "unoriginalores.configuration.title": "Unoriginal Ores Configs",
+  "unoriginalores.configuration.section.unoriginalores.common.toml": "Unoriginal Ores Configs",
+  "unoriginalores.configuration.section.unoriginalores.common.toml.title": "Unoriginal Ores Configs",
+  "unoriginalores.configuration.items": "Item List",
+  "unoriginalores.configuration.logDirtBlock": "Log Dirt Block",
+  "unoriginalores.configuration.magicNumberIntroduction": "Magic Number Text",
+  "unoriginalores.configuration.magicNumber": "Magic Number"
+}
