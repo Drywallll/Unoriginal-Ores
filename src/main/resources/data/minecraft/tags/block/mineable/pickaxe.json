@@ -1,0 +1,43 @@
+{
+  "replace": false,
+  "values": [
+    "unoriginalores:amber_block",
+    "unoriginalores:amber_ore",
+    "unoriginalores:amber_deepslate_ore",
+    "unoriginalores:aquamarine_block",
+    "unoriginalores:aquamarine_ore",
+    "unoriginalores:aquamarine_deepslate_ore",
+    "unoriginalores:garnet_block",
+    "unoriginalores:garnet_ore",
+    "unoriginalores:garnet_deepslate_ore",
+    "unoriginalores:onyx_block",
+    "unoriginalores:onyx_ore",
+    "unoriginalores:onyx_deepslate_ore",
+    "unoriginalores:opal_block",
+    "unoriginalores:opal_ore",
+    "unoriginalores:opal_deepslate_ore",
+    "unoriginalores:pearl_block",
+    "unoriginalores:pearl_ore",
+    "unoriginalores:pearl_deepslate_ore",
+    "unoriginalores:peridot_block",
+    "unoriginalores:peridot_ore",
+    "unoriginalores:peridot_deepslate_ore",
+    "unoriginalores:ruby_block",
+    "unoriginalores:ruby_ore",
+    "unoriginalores:ruby_deepslate_ore",
+    "unoriginalores:sapphire_block",
+    "unoriginalores:sapphire_ore",
+    "unoriginalores:sapphire_deepslate_ore",
+    "unoriginalores:topaz_block",
+    "unoriginalores:topaz_ore",
+    "unoriginalores:topaz_deepslate_ore",
+    "unoriginalores:tourmaline_block",
+    "unoriginalores:tourmaline_ore",
+    "unoriginalores:tourmaline_deepslate_ore",
+    "unoriginalores:turquoise_block",
+    "unoriginalores:turquoise_ore",
+    "unoriginalores:turquoise_deepslate_ore"
+   
+    
+  ]
+}

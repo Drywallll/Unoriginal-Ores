@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "unoriginalores:item/ruby_grapple_hook"
+  }
+}

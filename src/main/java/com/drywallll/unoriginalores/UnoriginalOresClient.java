@@ -1,4 +1,4 @@
-package com.example.examplemod;
+package com.drywallll.unoriginalores;
 
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
@@ -11,9 +11,9 @@ import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 
 // This class will not load on dedicated servers. Accessing client side code from here is safe.
-@Mod(value = UnoriginalOres.MODID, dist = Dist.CLIENT)
+@Mod(value = UnoriginalOres.MOD_ID, dist = Dist.CLIENT)
 // You can use EventBusSubscriber to automatically register all static methods in the class annotated with @SubscribeEvent
-@EventBusSubscriber(modid = UnoriginalOres.MODID, value = Dist.CLIENT)
+@EventBusSubscriber(modid = UnoriginalOres.MOD_ID, value = Dist.CLIENT)
 public class UnoriginalOresClient {
     public UnoriginalOresClient(ModContainer container) {
         // Allows NeoForge to create a config screen for this mod's configs.

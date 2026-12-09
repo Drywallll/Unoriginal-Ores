@@ -14,6 +14,14 @@ tasks.named('wrapper', Wrapper).configure {
     distributionType = Wrapper.DistributionType.BIN
 }
 
+//tasks.withType(jar) {
+ //   duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+//}
+
+tasks.withType(ProcessResources) {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
 version = mod_version
 group = mod_group_id
 
